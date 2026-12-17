@@ -1,5 +1,3 @@
-# Snapdragon-full-disable-thermal
-
 🔥 Snapdragon Full Thermal Disable & UserSpace v5.3
 
 Author: @Morningstar2404 | Compatibility: Qualcomm Snapdragon (MIUI / HyperOS / AOSP & CAF) | Root: Magisk / KernelSU / APatch
@@ -21,8 +19,9 @@ For advanced users, this module eliminates throttling across every software and 
 
 📥 Installation & Revert
 
-1. Flash the .zip file in Magisk / KernelSU / APatch and reboot.
-2. To return to stock behavior, simply toggle off or uninstall the module and reboot.
+1. Download the .zip file from the Releases section on the right.
+2. Flash the .zip file in Magisk / KernelSU / APatch and reboot.
+3. To return to stock behavior, simply toggle off or uninstall the module and reboot.
 
 ⚠️ Important Warnings (Read First!)
 
